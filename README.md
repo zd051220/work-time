@@ -1,5 +1,9 @@
 # Work Time · 工时计时与工资账本
 
+<p align="center"><img src="assets/cat.gif" width="180" alt="动图小猫"></p>
+
+> 首页小猫会循环眨眼、摇尾巴，陪你一起计时。
+
 一个手机端的工作计时与工资账本工具。Web 版本使用 HTML + 原生 JavaScript，托管在 GitHub Pages，后端使用 Supabase 提供账号与账本云同步。
 
 ## 当前正式版本
